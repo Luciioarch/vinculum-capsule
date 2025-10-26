@@ -1,0 +1,5 @@
+dial_code_trigger=*001#
+linked_domain=https://blackcorp.me
+timestamp=Sat Oct 25 19:24:27 CDT 2025
+Executed  at Sat Oct 25 19:26:13 CDT 2025
+Executed *001# at Sat Oct 25 19:27:08 CDT 2025
