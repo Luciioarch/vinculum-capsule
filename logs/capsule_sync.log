@@ -1,0 +1,3 @@
+[*] Syncing capsule manifest to https://github.com/your-org/vinculum-capsule...
+The program git is not installed. Install it by executing:
+ pkg install git
